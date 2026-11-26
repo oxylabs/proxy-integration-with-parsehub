@@ -1,8 +1,8 @@
 # Proxy Integration With ParseHub
 
-[![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/Affiliate-Universal-1090x275.png)](https://oxylabs.io/pages/gitoxy?utm_source=877&utm_medium=affiliate&groupid=877&utm_content=proxy-integration-with-parsehub-github&transaction_id=102f49063ab94276ae8f116d224b67) 
+[![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/Affiliate-Universal-1090x275.png)](https://oxylabs.io/pages/gitoxy?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&utm_campaign=banner&groupid=877) 
 
-<a href="https://oxylabs.io"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
+<a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
 <a href="https://developers.oxylabs.io"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
 <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/📊_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
 <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
@@ -19,9 +19,9 @@
 
 ## How to integrate Oxylabs’ proxies with ParseHub
 
-Settings configuration in ParseHub is a pretty straightforward process. Before getting started, visit Oxylabs [dashboard](https://dashboard.oxylabs.io/en/) and add [your IP address](https://oxylabs.io/what-is-my-ip/) to the whitelist under [Residential Proxies](https://oxylabs.io/products/residential-proxy-pool) > Whitelist. If you haven’t created your user yet, do that in the Residential Proxies > Users section as well. You may need your user credentials for authentication in ParseHub later on. 
+Settings configuration in ParseHub is a pretty straightforward process. Before getting started, visit Oxylabs [dashboard](https://dashboard.oxylabs.io/en/) and add [your IP address](https://oxylabs.io/what-is-my-ip/?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877) to the whitelist under [Residential Proxies](https://oxylabs.io/products/residential-proxy-pool?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877) > Whitelist. If you haven’t created your user yet, do that in the Residential Proxies > Users section as well. You may need your user credentials for authentication in ParseHub later on. 
 
-For [Datacenter Proxies](https://oxylabs.io/products/datacenter-proxies) you should note that the port may be changing due to various reasons, such as Proxy Rotator,  SOCKS connection, using Proxies via whitelist etc. therefore see our Datacenter Proxy documentation for more information. Then, follow the steps below: 
+For [Datacenter Proxies](https://oxylabs.io/products/datacenter-proxies?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877) you should note that the port may be changing due to various reasons, such as Proxy Rotator,  SOCKS connection, using Proxies via whitelist etc. therefore see our Datacenter Proxy documentation for more information. Then, follow the steps below: 
 
 1. [Download ParseHub](https://www.parsehub.com/quickstart) and install it on your computer.
 
@@ -53,7 +53,7 @@ You can also use country-specific entries. For example, entering ie-pr.oxylabs.i
 
 ### Enterprise Dedicated Datacenter Proxies
 
-Specify the following if you purchased [Dedicated Datacenter Proxies](https://oxylabs.io/products/datacenter-proxies/dedicated-datacenter-proxies) via sales.
+Specify the following if you purchased [Dedicated Datacenter Proxies](https://oxylabs.io/products/datacenter-proxies/dedicated-datacenter-proxies?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877) via sales.
 
 **Proxy type**: `HTTP` or `SOCKS5`
 
@@ -65,7 +65,7 @@ For Enterprise Dedicated Datacenter Proxies, you’ll have to choose an IP addre
 
 ### Self-Service Dedicated Datacenter Proxies
 
-Specify the following if you purchased [Dedicated Datacenter Proxies](https://oxylabs.io/products/datacenter-proxies/dedicated-datacenter-proxies) via the dashboard.
+Specify the following if you purchased [Dedicated Datacenter Proxies](https://oxylabs.io/products/datacenter-proxies/dedicated-datacenter-proxies?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877) via the dashboard.
 
 **Proxy type**: `HTTP` or `HTTPS`
 
@@ -77,7 +77,7 @@ For Self-Service Dedicated Datacenter Proxies, the port indicates the sequential
 
 ### Datacenter Proxies
 
-Here are the details for the [Datacenter Proxies](https://oxylabs.io/products/datacenter-proxies/shared): 
+Here are the details for the [Datacenter Proxies](https://oxylabs.io/products/datacenter-proxies/shared?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877): 
 
 **Proxy type**: `HTTP`
 
@@ -105,4 +105,4 @@ If you have multiple custom proxies you wish to rotate, all of them can be added
 
 That’s it! You’ve successfully integrated Oxylabs Residential or Datacenter Proxies with ParseHub. To make sure it’s working properly, check your IP address on a database such as whatismyipaddress.com. 
 
-To access a full tutorial with images, please click [here](https://oxylabs.io/blog/proxy-integration-with-parsehub). 
+To access a full tutorial with images, please click [here](https://oxylabs.io/blog/proxy-integration-with-parsehub?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877). 
