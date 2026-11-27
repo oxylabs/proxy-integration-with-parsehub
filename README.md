@@ -3,7 +3,7 @@
 [![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/Affiliate-Universal-1090x275.png)](https://oxylabs.io/pages/gitoxy?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&utm_campaign=banner&groupid=877) 
 
 <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
-<a href="https://developers.oxylabs.io"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
+<a href="https://developers.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
 <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/📊_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
 <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
 <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/▶️_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
@@ -47,7 +47,7 @@ For [Datacenter Proxies](https://oxylabs.io/products/datacenter-proxies?utm_sour
 
 **Port**: `7777` 
 
-You can also use country-specific entries. For example, entering ie-pr.oxylabs.io under **IP/Host** and `25000` under **Port** will acquire an Irish exit node. Please refer to our [documentation](https://developers.oxylabs.io/products/proxies/residential-proxies/location-settings/select-country) for a complete list of country-specific entry nodes or if you need a [sticky session](https://developers.oxylabs.io/proxies/residential-proxies/session-control/sticky-proxy-entry-nodes).
+You can also use country-specific entries. For example, entering ie-pr.oxylabs.io under **IP/Host** and `25000` under **Port** will acquire an Irish exit node. Please refer to our [documentation](https://developers.oxylabs.io/products/proxies/residential-proxies/location-settings/select-country?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877) for a complete list of country-specific entry nodes or if you need a [sticky session](https://developers.oxylabs.io/proxies/residential-proxies/session-control/sticky-proxy-entry-nodes?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877).
 
 8.1. Above is an example of how Residential Proxies can be integrated. For Datacenter proxies, there is only a minor change.
 
@@ -61,7 +61,7 @@ Specify the following if you purchased [Dedicated Datacenter Proxies](https://ox
 
 **Port**: `60000`
 
-For Enterprise Dedicated Datacenter Proxies, you’ll have to choose an IP address from the acquired list. Visit our [documentation](https://developers.oxylabs.io/proxies/dedicated-datacenter-proxies/enterprise/proxy-lists) for more details.
+For Enterprise Dedicated Datacenter Proxies, you’ll have to choose an IP address from the acquired list. Visit our [documentation](https://developers.oxylabs.io/proxies/dedicated-datacenter-proxies/enterprise/proxy-lists?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877) for more details.
 
 ### Self-Service Dedicated Datacenter Proxies
 
@@ -73,7 +73,7 @@ Specify the following if you purchased [Dedicated Datacenter Proxies](https://ox
 
 **Port**: `8001`
 
-For Self-Service Dedicated Datacenter Proxies, the port indicates the sequential number of an IP address from the acquired list. Check our [documentation](https://developers.oxylabs.io/proxies/dedicated-datacenter-proxies/self-service/proxy-list) for more details.
+For Self-Service Dedicated Datacenter Proxies, the port indicates the sequential number of an IP address from the acquired list. Check our [documentation](https://developers.oxylabs.io/proxies/dedicated-datacenter-proxies/self-service/proxy-list?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877) for more details.
 
 ### Datacenter Proxies
 
@@ -85,7 +85,7 @@ Here are the details for the [Datacenter Proxies](https://oxylabs.io/products/da
 
 **Port**: `8000`
 
-You can also use a country-specific entry. For example, if you want to rotate United States proxy pool only, use rotating port 8000 together with a parameter country-US in your username: Please refer to our [documentation](https://developers.oxylabs.io/products/proxies/datacenter-proxies/select-country) for a complete list of country-specific entry nodes.
+You can also use a country-specific entry. For example, if you want to rotate United States proxy pool only, use rotating port 8000 together with a parameter country-US in your username: Please refer to our [documentation](https://developers.oxylabs.io/products/proxies/datacenter-proxies/select-country?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877) for a complete list of country-specific entry nodes.
 
 If you’re using a Proxy Rotator, put `clientname.oxylabs.io` in the `HTTP` Proxy field and `60000` in the **Port field**. Click **OK** to save the settings.
 
