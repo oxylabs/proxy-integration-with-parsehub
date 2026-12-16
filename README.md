@@ -17,6 +17,25 @@
    
 [ParseHub](https://www.parsehub.com/) is a convenient low-cost tool for scraping public data from websites. It allows users to extract information to easy-to-read spreadsheets or APIs. In this guide, we'll demonstrate how to integrate ParseHub with Oxylabs proxies and get the best out of this tool. 
 
+- [What is proxy integration with ParseHub?](#what-is-proxy-integration-with-parsehub)
+- [Practical use cases](#practical-use-cases)
+- [Why choose Oxylabs?](#why-choose-oxylabs)
+- [FAQ](#faq)
+- [Learn more](#learn-more)
+- [Contacts](#contacts)
+
+## What is proxy integration with ParseHub?
+
+ParseHub is a visual web scraping tool: you click through a page in its browser and it records the
+selection as a repeatable extraction. Because every run is an ordinary HTTP request underneath,
+ParseHub lets you put a custom proxy in front of it, so the requests leave from an address you
+choose rather than from ParseHub's own infrastructure.
+
+Proxy integration with ParseHub is therefore a configuration task, not a coding one — you paste a
+proxy endpoint and its credentials into the project's settings. This guide gives the exact values
+for [Residential Proxies](https://oxylabs.io/products/residential-proxy-pool?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877) and for enterprise, self-service and shared
+[Datacenter Proxies](https://oxylabs.io/products/datacenter-proxies?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877), including how a country is selected in each case.
+
 ## How to integrate Oxylabs’ proxies with ParseHub
 
 Settings configuration in ParseHub is a pretty straightforward process. Before getting started, visit Oxylabs [dashboard](https://dashboard.oxylabs.io/en/?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877) and add [your IP address](https://oxylabs.io/what-is-my-ip/?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877) to the whitelist under [Residential Proxies](https://oxylabs.io/products/residential-proxy-pool?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877) > Whitelist. If you haven’t created your user yet, do that in the Residential Proxies > Users section as well. You may need your user credentials for authentication in ParseHub later on. 
@@ -47,7 +66,7 @@ For [Datacenter Proxies](https://oxylabs.io/products/datacenter-proxies?utm_sour
 
 **Port**: `7777` 
 
-You can also use country-specific entries. For example, entering ie-pr.oxylabs.io under **IP/Host** and `25000` under **Port** will acquire an Irish exit node. Please refer to our [documentation](https://developers.oxylabs.io/products/proxies/residential-proxies/location-settings/select-country?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877) for a complete list of country-specific entry nodes or if you need a [sticky session](https://developers.oxylabs.io/proxies/residential-proxies/session-control/sticky-proxy-entry-nodes?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877).
+You can also use country-specific entries. For example, entering ie-pr.oxylabs.io under **IP/Host** and `25000` under **Port** will acquire an Irish exit node. Please refer to our [documentation](https://developers.oxylabs.io/products/proxies/residential-proxies/location-settings/select-country?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877) for a complete list of country-specific entry nodes or if you need a [sticky session](https://developers.oxylabs.io/products/proxies/residential-proxies/session-control?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877).
 
 8.1. Above is an example of how Residential Proxies can be integrated. For Datacenter proxies, there is only a minor change.
 
@@ -106,3 +125,58 @@ If you have multiple custom proxies you wish to rotate, all of them can be added
 That’s it! You’ve successfully integrated Oxylabs Residential or Datacenter Proxies with ParseHub. To make sure it’s working properly, check your IP address on a database such as whatismyipaddress.com. 
 
 To access a full tutorial with images, please click [here](https://oxylabs.io/blog/proxy-integration-with-parsehub?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877). 
+
+## Practical use cases
+
+| Use case | What it shows |
+| --- | --- |
+| Residential Proxies | The residential entry point and the username format ParseHub expects |
+| Enterprise Dedicated Datacenter Proxies | A dedicated IP taken from your enterprise proxy list |
+| Self-Service Dedicated Datacenter Proxies | The self-service proxy list and its credentials |
+| Shared Datacenter Proxies | The shared datacenter endpoint with country targeting |
+| Adding proxies in the UI | Where custom proxies are entered in a ParseHub account |
+| Session control | Sticky entry nodes, for keeping one IP across a multi-page run |
+
+## Why choose Oxylabs?
+
+- **One of the largest proxy pools on the market:** 175M+ residential IPs across 195 countries, with country, city, state, ZIP, ASN and coordinate-level targeting.
+- **Protocols you already use:** HTTP, HTTPS and SOCKS5, authenticated with a username and password or by whitelisting your IP.
+- **Stability you can plan around:** an average 99.9% uptime, with 24/7 system maintenance by in-house engineers.
+- **Ethically sourced:** the residential pool is built from informed, consenting participants, and Oxylabs is a founding member of the Ethical Web Data Collection Initiative.
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
+
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+
+## FAQ
+
+### Which Oxylabs proxies work with ParseHub?
+
+All of them — residential, enterprise and self-service dedicated datacenter, and shared datacenter. The host and username format differ per product and are listed above.
+
+### Where are custom proxies entered in ParseHub?
+
+In the project's settings rather than globally; the [Adding custom proxies](#adding-custom-proxies-to-your-parsehub-account) section shows the screen. ParseHub documents custom proxies as a paid-plan feature.
+
+### How do I keep the same IP across a multi-page run?
+
+Use a sticky session. Residential usernames accept a session identifier that holds one exit node for the session's lifetime — see the [session control documentation](https://developers.oxylabs.io/products/proxies/residential-proxies/session-control?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877).
+
+### How do I target a specific country?
+
+Through the username for residential traffic, and through a country-specific entry node for datacenter traffic. Both forms are written out in the sections above.
+
+### Is there an alternative to configuring proxies by hand?
+
+Yes — [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877) handles the request, rendering and retries itself and returns the finished page, so no proxy configuration is involved. It suits pipelines you drive from code rather than from a visual tool.
+
+## Learn more
+
+- [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877) — managed fetching, rendering and parsing, and its [documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877)
+- [Residential Proxies](https://oxylabs.io/products/residential-proxy-pool?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877) and [Datacenter Proxies](https://oxylabs.io/products/datacenter-proxies?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877)
+- [Proxy integration guides](https://github.com/oxylabs/proxy-integrations) — the same setup in other tools and languages
+- [Pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877)
+- [Web scraping tutorials](https://github.com/oxylabs/web-scraping-tutorials) — the full index of Oxylabs tutorial repositories
+
+## Contacts
+
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
