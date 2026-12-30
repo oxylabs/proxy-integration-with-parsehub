@@ -165,6 +165,10 @@ Use a sticky session. Residential usernames accept a session identifier that hol
 
 Through the username for residential traffic, and through a country-specific entry node for datacenter traffic. Both forms are written out in the sections above.
 
+### Can I target more than one country at a time?
+
+Yes, on Residential and Mobile Proxies. The `cc` parameter takes up to 20 comma-separated ISO 3166-1 alpha-2 country codes, so one proxy entry covers every market in the list rather than one entry per country. Enter `pr.oxylabs.io` under **IP/Host** with port `7777`, and `customer-USERNAME-cc-DE,FR,GB,US,LT` as the username. IPs are spread across the listed countries in proportion to the pool available in each, and the other location parameters do not apply alongside a country list — see the [location settings documentation](https://developers.oxylabs.io/products/proxies/residential-proxies/location-settings?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877).
+
 ### Is there an alternative to configuring proxies by hand?
 
 Yes — [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=proxy-integration-with-parsehub&groupid=877) handles the request, rendering and retries itself and returns the finished page, so no proxy configuration is involved. It suits pipelines you drive from code rather than from a visual tool.
